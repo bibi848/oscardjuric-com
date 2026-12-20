@@ -3,7 +3,6 @@ import Layout from '../layouts/Layout.astro';
 import CursorEye from '../components/CursorEye.astro';
 import PointingHand from '../components/PointingHand.astro';
 
-// Lightweight preview data for the homepage — date + title only.
 const educationPreview = [
   { period: '10/2026 – Present', title: 'PhD, Computational Engineering' },
   { period: '09/2022 – 06/2026', title: 'MEng, Mechanical Engineering' },
@@ -236,7 +235,7 @@ const projectPreview = [
     align-items: flex-start;
   }
 
-  /* --- Content sections --- */
+  // Content sections
   .content-section {
     width: 100%;
     max-width: 40rem;
@@ -256,7 +255,7 @@ const projectPreview = [
     line-height: 1.6;
   }
 
-  /* --- Education & Experience preview block --- */
+  // Education & Experience preview block
   .preview-block {
     position: relative;
     overflow: visible;
@@ -419,7 +418,7 @@ const projectPreview = [
 </style>
 
 <script>
-  // --- Hero fade + static handling ---
+  // Hero fade + static handling
   const heroContent = document.getElementById('hero-content');
   const scrollHint = document.getElementById('scroll-hint');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
